@@ -1,0 +1,12 @@
+# Not sent to docker build
+Dockerfile
+.dockerignore
+.git
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+*.log
+AGENTS.md
+CLAUDE.md

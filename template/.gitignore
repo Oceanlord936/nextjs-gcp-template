@@ -1,0 +1,13 @@
+# Never commit local secrets or build output.
+# Anchor folder names to where they are (/web/uploads/, not uploads/): an unanchored name
+# also hides source folders with the same name, such as app/api/uploads/.
+.env
+.env.*
+!.env.example
+*.pem
+*.key.json
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+*.log
